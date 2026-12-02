@@ -42,7 +42,7 @@
         <assertj-core.version>3.27.7</assertj-core.version>
         <build-resources.version>2026.07.1</build-resources.version>
         <java.version>11</java.version>
-        <junit-jupiter.version>5.14.4</junit-jupiter.version>
+        <junit-jupiter.version>5.14.5</junit-jupiter.version>
         <kotlin.version>2.4.21</kotlin.version>
         <license.id>neo4j_apache_v2</license.id>
         <licensing-maven-plugin.version>1.7.12</licensing-maven-plugin.version>
