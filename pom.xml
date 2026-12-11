@@ -43,7 +43,7 @@
         <build-resources.version>2026.07.1</build-resources.version>
         <java.version>11</java.version>
         <junit-jupiter.version>5.14.5</junit-jupiter.version>
-        <kotlin.version>2.4.21</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
         <license.id>neo4j_apache_v2</license.id>
         <licensing-maven-plugin.version>1.7.12</licensing-maven-plugin.version>
         <licensing.prepend.text>/license/${license.id}/notice.txt</licensing.prepend.text>
