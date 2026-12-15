@@ -13,6 +13,7 @@ import jetbrains.buildServer.configs.kotlin.buildSteps.script
 const val GITHUB_OWNER = "neo4j"
 const val GITHUB_REPOSITORY = "caniuse"
 const val MAVEN_DEFAULT_ARGS = "--no-transfer-progress --batch-mode --show-version"
+val MAVEN_VERSION = MavenBuildStep.MavenVersion.Bundled_3_9()
 
 // Docker run arguments for build steps that run Testcontainers inside the build container (Docker
 // socket mounted). Pins the Testcontainers Docker host to the agent's IPv4 bridge gateway: when the
@@ -182,6 +183,7 @@ fun BuildSteps.runMaven(
 ): MavenBuildStep {
   val maven =
       this.maven {
+        mavenVersion = MAVEN_VERSION
         dockerImagePlatform = MavenBuildStep.ImagePlatform.Linux
         dockerImage = javaVersion.dockerImage
         dockerRunParameters =
@@ -211,7 +213,7 @@ fun BuildSteps.commitAndPush(
     scriptContent =
         """
           #!/bin/bash -eu
-         
+
           git add $includeFiles
           git commit -m "$commitMessage"
           git push
